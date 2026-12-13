@@ -4,8 +4,8 @@
     "slug": "claude-code-agency-kit",
     "title": "AI Dev Agency Operating System for Claude Code",
     "price_tier": "$49",
-    "status": "pending",
-    "attempts": 0,
+    "status": "in_progress",
+    "attempts": 1,
     "specs": {
       "target_user": "Freelance developers and small dev agencies using Claude Code",
       "deliverables": [
@@ -15,7 +15,8 @@
         "Sample client SOW (Statement of Work) and technical handoff checklist"
       ],
       "tech_stack": "Markdown, Python 3.11+ (standard library only), Bash"
-    }
+    },
+    "started_at": "2026-12-13T03:53:43Z"
   },
   {
     "id": "prod-002",
