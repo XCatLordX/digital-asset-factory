@@ -1,0 +1,36 @@
+[
+  {
+    "id": "prod-001",
+    "slug": "claude-code-agency-kit",
+    "title": "AI Dev Agency Operating System for Claude Code",
+    "price_tier": "$49",
+    "status": "pending",
+    "specs": {
+      "target_user": "Freelance developers and small dev agencies using Claude Code",
+      "deliverables": [
+        "Pre-configured CLAUDE.md templates for Next.js, Python FastAPI, and Shopify apps",
+        "5 custom slash commands (/audit-security, /generate-pr, /client-report, /db-migrate, /write-tests)",
+        "Automated client project estimator CLI script in Python",
+        "Sample client SOW (Statement of Work) and technical handoff checklist"
+      ],
+      "tech_stack": "Markdown, Python 3.11+ (standard library only), Bash"
+    }
+  },
+  {
+    "id": "prod-002",
+    "slug": "chrome-ext-stripe-boilerplate",
+    "title": "Manifest V3 Chrome Extension + LemonSqueezy Paywall Starter",
+    "price_tier": "$79",
+    "status": "pending",
+    "specs": {
+      "target_user": "Indie hackers building paid browser extensions",
+      "deliverables": [
+        "Chrome Extension Manifest V3 setup with TypeScript and Tailwind CSS",
+        "Background service worker handling license key activation & caching via LemonSqueezy API",
+        "Popup UI with Free vs Pro feature gating and upgrade modal",
+        "Mock API server in Node.js so buyers can test license validation locally without an active store"
+      ],
+      "tech_stack": "TypeScript, Vite, Tailwind CSS, Node.js"
+    }
+  }
+]
