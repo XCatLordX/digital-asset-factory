@@ -1,0 +1,32 @@
+{
+  "client": "Harborline Freight Co.",
+  "project": "Shipment Tracking API",
+  "stack": "fastapi",
+  "summary": "A partner-facing REST API that aggregates carrier tracking events, exposes shipment status to customers and pushes delivery webhooks to partner systems.",
+  "start_date": "2027-02-01",
+  "features": [
+    {"id": "project-setup"},
+    {"id": "env-config"},
+    {"id": "auth-email", "complexity": "low", "notes": "Admin console users only; partners use API keys."},
+    {"id": "rbac"},
+    {"id": "db-schema", "complexity": "high", "notes": "Shipments, legs, events and partner accounts with history tables."},
+    {"id": "rest-endpoint", "quantity": 5, "notes": "Shipments, events, partners, API keys and reports."},
+    {"id": "third-party-api", "quantity": 3, "notes": "Three carrier tracking APIs with normalised event codes."},
+    {"id": "background-jobs"},
+    {"id": "webhooks-outbound"},
+    {"id": "csv-import", "notes": "Bulk shipment upload for partners without integrations."},
+    {"id": "audit-log"},
+    {"id": "docker-deploy"},
+    {"id": "observability"},
+    {"id": "e2e-test-suite", "complexity": "high", "notes": "Contract tests against recorded carrier responses."},
+    {"id": "handoff-docs"}
+  ],
+  "assumptions": [
+    "Client provides sandbox credentials for all three carriers before development starts.",
+    "Deployment target is the client's existing AWS account."
+  ],
+  "out_of_scope": [
+    "A customer-facing tracking web UI.",
+    "Carrier contract negotiation and API fees."
+  ]
+}

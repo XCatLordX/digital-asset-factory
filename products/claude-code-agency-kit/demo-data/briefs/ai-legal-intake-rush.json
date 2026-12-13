@@ -1,0 +1,33 @@
+{
+  "client": "Quillmark Legal",
+  "project": "AI Client Intake Assistant",
+  "stack": "nextjs",
+  "summary": "A secure intake portal where prospective clients describe their case; the assistant extracts key facts, checks conflicts against a case list and drafts an intake memo for an attorney.",
+  "start_date": "2027-01-04",
+  "rush": true,
+  "features": [
+    {"id": "project-setup"},
+    {"id": "env-config"},
+    {"id": "auth-magic-link"},
+    {"id": "rbac"},
+    {"id": "dashboard-shell"},
+    {"id": "crud-screen", "quantity": 2, "notes": "Intakes and attorney review queue."},
+    {"id": "rag-pipeline", "notes": "Search the firm's practice-area guides to ground follow-up questions."},
+    {"id": "llm-feature", "complexity": "high", "notes": "Structured fact extraction and intake memo drafting with citations."},
+    {"id": "audit-log"},
+    {"id": "gdpr-tooling"},
+    {"id": "observability"},
+    {"id": "handoff-docs"}
+  ],
+  "custom_items": [
+    {"name": "Conflict check against case list export", "hours": 8, "notes": "Fuzzy name matching against the firm's weekly CSV export."}
+  ],
+  "assumptions": [
+    "The firm approves the LLM provider's data processing terms before week 1.",
+    "Rush engagement: dedicated priority scheduling for the full project."
+  ],
+  "out_of_scope": [
+    "Legal advice content and attorney review time.",
+    "Integration with the firm's practice-management system."
+  ]
+}

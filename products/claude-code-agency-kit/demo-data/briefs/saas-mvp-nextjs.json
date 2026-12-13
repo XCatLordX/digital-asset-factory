@@ -1,0 +1,39 @@
+{
+  "client": "Lumen & Pike Studio",
+  "project": "Client Feedback Portal MVP",
+  "stack": "nextjs",
+  "summary": "A multi-tenant SaaS where design studios collect client feedback on deliverables, with subscription billing and an AI summary of each feedback round.",
+  "start_date": "2027-01-11",
+  "rush": false,
+  "features": [
+    {"id": "project-setup"},
+    {"id": "env-config"},
+    {"id": "design-system", "complexity": "low", "notes": "Use shadcn/ui with the studio's brand colours."},
+    {"id": "marketing-site"},
+    {"id": "auth-email"},
+    {"id": "auth-oauth", "quantity": 2, "notes": "Google and Microsoft."},
+    {"id": "multi-tenancy"},
+    {"id": "dashboard-shell"},
+    {"id": "crud-screen", "quantity": 3, "notes": "Projects, deliverables and feedback rounds."},
+    {"id": "file-uploads", "complexity": "high", "notes": "PDF and image proofs up to 200 MB with annotation thumbnails."},
+    {"id": "stripe-subscriptions"},
+    {"id": "transactional-email"},
+    {"id": "llm-feature", "notes": "Summarise each feedback round into action items."},
+    {"id": "observability", "complexity": "low"},
+    {"id": "e2e-test-suite"},
+    {"id": "handoff-docs"}
+  ],
+  "custom_items": [
+    {"name": "Figma comments importer", "hours": 10, "notes": "One-way import of Figma file comments into a feedback round."}
+  ],
+  "assumptions": [
+    "Client supplies final brand guidelines and marketing copy before week 2.",
+    "Hosting on Vercel and a managed Postgres provider; the client owns both accounts.",
+    "One round of design revisions per milestone."
+  ],
+  "out_of_scope": [
+    "Native mobile apps.",
+    "Ongoing hosting, email and LLM API usage costs.",
+    "Content writing and SEO campaigns."
+  ]
+}

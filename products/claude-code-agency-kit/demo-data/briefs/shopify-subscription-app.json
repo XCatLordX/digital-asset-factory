@@ -1,0 +1,34 @@
+{
+  "client": "Fernwood Roasters",
+  "project": "Coffee Subscription Shopify App",
+  "stack": "shopify",
+  "summary": "A private Shopify app that lets customers build a recurring coffee subscription from the product page, with merchant analytics and automated order syncing.",
+  "start_date": "2027-01-18",
+  "features": [
+    {"id": "project-setup"},
+    {"id": "env-config"},
+    {"id": "shopify-oauth"},
+    {"id": "db-schema"},
+    {"id": "dashboard-shell", "complexity": "low", "notes": "Polaris admin pages."},
+    {"id": "crud-screen", "quantity": 2, "notes": "Subscription plans and subscriber management."},
+    {"id": "theme-app-extension", "notes": "Subscribe-and-save block on product pages."},
+    {"id": "shopify-webhooks"},
+    {"id": "shopify-admin-sync"},
+    {"id": "shopify-billing", "complexity": "low"},
+    {"id": "charts-dashboard", "complexity": "low", "notes": "MRR, churn and top blends."},
+    {"id": "transactional-email", "complexity": "low"},
+    {"id": "accessibility-pass", "complexity": "low"},
+    {"id": "handoff-docs"}
+  ],
+  "custom_items": [
+    {"name": "Roast schedule cut-off logic", "hours": 6, "notes": "Orders placed after Wednesday noon ship in the next roast cycle."}
+  ],
+  "assumptions": [
+    "The store is on a Shopify plan that supports selling plans.",
+    "Fernwood staff test on a development store provided by us."
+  ],
+  "out_of_scope": [
+    "Public Shopify App Store listing and review.",
+    "Theme redesign beyond the app block."
+  ]
+}

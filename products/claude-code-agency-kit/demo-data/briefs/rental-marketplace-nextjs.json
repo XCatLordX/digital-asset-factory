@@ -1,0 +1,33 @@
+{
+  "client": "Tidepool Rentals",
+  "project": "Beach Gear Rental Marketplace",
+  "stack": "nextjs",
+  "summary": "A two-sided marketplace where local shops list beach gear and tourists book and pay online, available in English and Spanish.",
+  "features": [
+    {"id": "project-setup"},
+    {"id": "env-config"},
+    {"id": "design-system"},
+    {"id": "marketing-site", "complexity": "high", "notes": "Location landing pages generated per beach town."},
+    {"id": "auth-email"},
+    {"id": "auth-oauth"},
+    {"id": "rbac", "notes": "Shop owner, staff and customer roles."},
+    {"id": "dashboard-shell"},
+    {"id": "crud-screen", "quantity": 4, "notes": "Shops, listings, bookings and reviews."},
+    {"id": "search", "notes": "Search by location, date availability and gear type."},
+    {"id": "file-uploads"},
+    {"id": "one-time-checkout", "complexity": "high", "notes": "Split payments to shops with a platform fee."},
+    {"id": "transactional-email"},
+    {"id": "i18n"},
+    {"id": "accessibility-pass"},
+    {"id": "e2e-test-suite"},
+    {"id": "handoff-docs"}
+  ],
+  "assumptions": [
+    "Payments use Stripe Connect Express accounts for shops.",
+    "Spanish translations are supplied by the client."
+  ],
+  "out_of_scope": [
+    "Native mobile apps.",
+    "Insurance or damage-deposit handling."
+  ]
+}

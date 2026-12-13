@@ -4,7 +4,7 @@
     "slug": "claude-code-agency-kit",
     "title": "AI Dev Agency Operating System for Claude Code",
     "price_tier": "$49",
-    "status": "in_progress",
+    "status": "ready_for_review",
     "attempts": 1,
     "specs": {
       "target_user": "Freelance developers and small dev agencies using Claude Code",
@@ -16,7 +16,9 @@
       ],
       "tech_stack": "Markdown, Python 3.11+ (standard library only), Bash"
     },
-    "started_at": "2026-12-13T03:53:43Z"
+    "started_at": "2026-12-13T03:53:43Z",
+    "output_zip": "dist/claude-code-agency-kit-v1.0.0.zip",
+    "completed_at": "2026-12-13T04:06:28Z"
   },
   {
     "id": "prod-002",
