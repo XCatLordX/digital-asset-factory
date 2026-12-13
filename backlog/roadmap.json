@@ -5,6 +5,7 @@
     "title": "AI Dev Agency Operating System for Claude Code",
     "price_tier": "$49",
     "status": "pending",
+    "attempts": 0,
     "specs": {
       "target_user": "Freelance developers and small dev agencies using Claude Code",
       "deliverables": [
@@ -18,10 +19,11 @@
   },
   {
     "id": "prod-002",
-    "slug": "chrome-ext-stripe-boilerplate",
+    "slug": "chrome-ext-lemonsqueezy-boilerplate",
     "title": "Manifest V3 Chrome Extension + LemonSqueezy Paywall Starter",
     "price_tier": "$79",
     "status": "pending",
+    "attempts": 0,
     "specs": {
       "target_user": "Indie hackers building paid browser extensions",
       "deliverables": [
